@@ -1,5 +1,5 @@
-# Platform 
+## Platform 
+The platform cover in this wiki is 
+## Computer
 
-# Computer
-
-# Sensors
+## Sensors
