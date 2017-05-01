@@ -9,6 +9,6 @@ Instructions to do the update are  [here](https://software.intel.com/en-us/flash
 Due to the Joule running an x86 architecture most linux installs will work. But to ensure that the right modules are compiled for it the best option is the custom [Ubuntu Image](http://people.canonical.com/~platform/snappy/tuchuck/desktop-final/tuchuck-xenial-desktop-iso-20170317-0.iso). Another option is to run the Ubuntu core build, all information can be found [here](https://developer.ubuntu.com/core/get-started/intel-joule). 
 
 ## Changing Boot Order
-
+Due to the Joule comming 
 
 ## Installing Operating System 
