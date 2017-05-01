@@ -1,5 +1,5 @@
 ## Hardware
-Documentation for the Intel Joule 570x can be found on the Intel website [here](https://software.intel.com/en-us/iot/hardware/joule/documentation).
+Documentation for the Intel Joule 570x can be found on the Intel website [here](https://software.intel.com/en-us/iot/hardware/joule/dev-kit).
 
 ## Updating Bios
 When setting up a new Intel Joule 570x it is important that the first thing that is done is upgrading the BIOS.
